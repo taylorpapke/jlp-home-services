@@ -33,6 +33,19 @@
 			.menu li {
 				color: #000000;
 			}
+
+			.duns-seal {
+				border-bottom: 0;
+				display: inline-block;
+				margin-bottom: 1.5em;
+
+				img {
+					display: block;
+					height: auto;
+					mix-blend-mode: multiply; // hides the image's white background
+					width: 8em;
+				}
+			}
 		}
 
 		#header + #wrapper + & {

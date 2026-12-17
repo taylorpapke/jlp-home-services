@@ -4084,6 +4084,19 @@ textarea {
 	color: #000000;
 }
 
+#footer > .inner .duns-seal {
+	border-bottom: 0;
+	display: inline-block;
+	margin-bottom: 1.5em;
+}
+
+#footer > .inner .duns-seal img {
+	display: block;
+	height: auto;
+	mix-blend-mode: multiply; /* hides the image's white background */
+	width: 8em;
+}
+
 input[type="submit"],
 input[type="reset"],
 input[type="button"],
