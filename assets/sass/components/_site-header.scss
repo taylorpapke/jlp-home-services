@@ -212,3 +212,9 @@
 			padding: 1.25em;
 		}
 	}
+
+	/* Contact form spam trap: hidden from people, visible to simple bots */
+	.quote-form .form-extra {
+		position: absolute;
+		left: -9999px;
+	}

@@ -1,0 +1,14 @@
+name = "jlp-contact-form"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://www.jlphomeservices.com,https://jlphomeservices.com"
+# Google Form question IDs. These must match the form set in GOOGLE_FORM_ID.
+ENTRY_NAME = "entry.2005620554"
+ENTRY_EMAIL = "entry.1045781291"
+ENTRY_COMMENTS = "entry.839337160"
+
+# Secrets: never put these in this file. Set them with:
+#   npx wrangler secret put TURNSTILE_SECRET
+#   npx wrangler secret put GOOGLE_FORM_ID

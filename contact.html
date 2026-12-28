@@ -21,24 +21,33 @@
 				<div class="inner contact-content">
 					<h1 class="major">Get In Touch</h1>
 					<p>Ready to get started on your project? Fill out the form below with details about your needs, and we’ll get back to you with a personalized quote.</p>
-					<form class="quote-form" action="https://docs.google.com/forms/d/e/1FAIpQLScmQ910ZJ3uLYu-h00DMtsJ05PzB8NFdmK_rBTfQGvouToaNQ/formResponse" method="post" target="_blank">
+					<form class="quote-form" method="post" data-endpoint="https://jlp-contact-form.jlphomeservices.workers.dev">
 						<div class="fields">
 							<div class="field half">
 								<label for="name">Name</label>
-								<input type="text" id="name" name="entry.2005620554" placeholder="Your name" required>
+								<input type="text" id="name" name="name" placeholder="Your name" required>
 							</div>
 							<div class="field half">
 								<label for="email">Email</label>
-								<input type="email" id="email" name="entry.1045781291" placeholder="you@example.com" required>
+								<input type="email" id="email" name="email" placeholder="you@example.com" required>
 							</div>
 							<div class="field">
 								<label for="comments">How can we help?</label>
-								<textarea id="comments" name="entry.839337160" rows="7" placeholder="Tell us about your project" required></textarea>
+								<textarea id="comments" name="comments" rows="7" placeholder="Tell us about your project" required></textarea>
+							</div>
+							<div class="form-extra" aria-hidden="true">
+								<label for="hp_extra">Leave this field empty</label>
+								<input type="text" id="hp_extra" name="hp_extra" tabindex="-1" autocomplete="off">
+							</div>
+							<div class="field">
+								<div class="cf-turnstile" data-sitekey="0x4AAAAAAHEuP922Ektoztyo" data-theme="light" data-size="flexible"></div>
+								<noscript>Please turn on JavaScript to send this form.</noscript>
 							</div>
 						</div>
 						<ul class="actions">
 							<li><button type="submit" class="button primary">Send Request</button></li>
 						</ul>
+						<p id="form-status" role="status"></p>
 					</form>
 				</div>
 			</section>
@@ -51,5 +60,7 @@
 				<ul class="menu"><li>&copy; 2025 JLP Home Services. All rights reserved.</li></ul>
 			</div>
 		</footer>
+		<script src="assets/js/contact-form.js"></script>
+		<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 	</body>
 </html>
