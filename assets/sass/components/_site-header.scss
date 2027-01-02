@@ -202,6 +202,11 @@
 
 		.home-gallery {
 			grid-template-columns: repeat(2, 1fr);
+
+			/* With an odd number of photos, the last one fills the row */
+			img:last-child:nth-child(odd) {
+				grid-column: 1 / -1;
+			}
 		}
 
 		.home-details {
